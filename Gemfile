@@ -2,7 +2,7 @@ source "https://rubygems.org"
 
 ruby "4.0.10"
 
-gem "pg", "1.7.0"
+gem "pg", "1.7.1"
 gem "annotate"
 gem "byebug"
 # Bundle edge Rails instead: gem "rails", github: "rails/rails", branch: "main"

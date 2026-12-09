@@ -192,7 +192,7 @@ GEM
     parser (3.3.14.0)
       ast (~> 2.4.1)
       racc
-    pg (1.7.0)
+    pg (1.7.1)
     pp (0.6.4)
       prettyprint
     prettyprint (0.2.1)
@@ -370,7 +370,7 @@ DEPENDENCIES
   jbuilder
   jquery-rails (~> 4.6.1)
   jsbundling-rails
-  pg (= 1.7.0)
+  pg (= 1.7.1)
   puma (>= 5.0)
   rails (~> 8.1.4)
   rspec-rails (~> 8.1)
